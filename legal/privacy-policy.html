@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Smart Ruler Capture</title>
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest">
+    <link rel="icon" href="assets/favicon_io/favicon.ico" type="image/x-icon">
+    
+    <!-- Fonts & Scripts (Same as License) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+                    colors: { background: '#09090b', surface: '#18181b', border: 'rgba(255,255,255,0.08)', primary: '#22d3ee' }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #09090b; color: #e4e4e7; }
+        .glass { background: rgba(24, 24, 27, 0.6); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+        .bg-grid { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px); background-size: 40px 40px; mask-image: radial-gradient(ellipse 80% 50% at 50% 0%, #000 70%, transparent 100%); }
+    </style>
+</head>
+<body class="relative min-h-screen">
+
+    <div class="fixed inset-0 z-0 pointer-events-none"><div class="bg-grid absolute inset-0"></div></div>
+
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+            <a href="../index.html" class="flex items-center gap-2">
+                <div class="relative w-8 h-8 flex items-center justify-center p-1">
+                    <img src="../assets/icons/logo.svg" alt="Logo" class="w-full h-full object-contain">
+                </div>
+                <span class="text-sm font-semibold tracking-tight text-zinc-100">Smart Ruler</span>
+            </a>
+            <a href="../index.html" class="text-xs font-medium text-zinc-400 hover:text-white transition-colors flex items-center gap-2">
+                <span class="iconify" data-icon="lucide:arrow-left" data-width="14"></span> Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <main class="relative z-10 pt-32 pb-20 max-w-3xl mx-auto px-6">
+        
+        <div class="mb-12 border-b border-white/5 pb-8">
+            <h1 class="text-3xl font-semibold text-white mb-2">Privacy Policy</h1>
+            <p class="text-sm text-zinc-500">Last updated: January 2025</p>
+        </div>
+
+        <div class="space-y-12">
+            
+            <!-- Intro -->
+            <section>
+                <p class="text-zinc-400 leading-7">
+                    At Smart Ruler Capture, we believe your data belongs to you. Our software is designed to function 
+                    <strong class="text-white">100% offline</strong>. We do not track you, we do not upload your screenshots, 
+                    and we do not sell your information.
+                </p>
+            </section>
+
+            <!-- What we don't collect -->
+            <section class="bg-surface rounded-xl p-6 border border-white/5">
+                <h2 class="text-lg font-medium text-white mb-6 flex items-center gap-2">
+                    <span class="iconify text-primary" data-icon="lucide:shield-off"></span> Zero Data Collection
+                </h2>
+                <div class="space-y-4">
+                    <div class="flex gap-4 items-start">
+                        <div class="mt-1 min-w-[20px] text-zinc-600"><span class="iconify" data-icon="lucide:x" data-width="16"></span></div>
+                        <div>
+                            <h3 class="text-sm font-medium text-zinc-200">No Personal Information</h3>
+                            <p class="text-xs text-zinc-500 mt-1">We do not collect names, emails, IP addresses, or location data.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div class="mt-1 min-w-[20px] text-zinc-600"><span class="iconify" data-icon="lucide:x" data-width="16"></span></div>
+                        <div>
+                            <h3 class="text-sm font-medium text-zinc-200">No Image Uploads</h3>
+                            <p class="text-xs text-zinc-500 mt-1">Your screenshots and measurements are processed locally on your CPU/GPU. They never leave your device.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div class="mt-1 min-w-[20px] text-zinc-600"><span class="iconify" data-icon="lucide:x" data-width="16"></span></div>
+                        <div>
+                            <h3 class="text-sm font-medium text-zinc-200">No Analytics</h3>
+                            <p class="text-xs text-zinc-500 mt-1">We do not track button clicks, usage time, or feature utilization.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Local Storage -->
+            <section>
+                <h2 class="text-lg font-medium text-white mb-4">Local Data Storage</h2>
+                <p class="text-sm text-zinc-400 mb-4 leading-relaxed">
+                    The application creates simple configuration files on your local drive to remember your preferences between sessions.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-4 border border-white/5 rounded bg-white/[0.02]">
+                        <span class="text-xs font-mono text-primary mb-1 block">settings.json</span>
+                        <p class="text-xs text-zinc-500">Stores UI theme, grid settings, and hotkey preferences.</p>
+                    </div>
+                    <div class="p-4 border border-white/5 rounded bg-white/[0.02]">
+                        <span class="text-xs font-mono text-primary mb-1 block">/Captures</span>
+                        <p class="text-xs text-zinc-500">Screenshots are saved strictly to the directory you explicitly select.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Third Party -->
+            <section>
+                <h2 class="text-lg font-medium text-white mb-4">Third-Party Services</h2>
+                <p class="text-sm text-zinc-400 leading-relaxed">
+                    Smart Ruler Capture is a standalone executable. It does not integrate with Google Analytics, Facebook Pixel, or any cloud storage providers.
+                </p>
+            </section>
+
+            <!-- Contact -->
+            <section class="pt-8 border-t border-white/5">
+                <h2 class="text-lg font-medium text-white mb-4">Questions?</h2>
+                <p class="text-sm text-zinc-400 mb-4">
+                    Because we don't collect data, we can't provide you with a copy of your data (we don't have it). 
+                    However, if you have questions about the code security:
+                </p>
+                <a href="mailto:privacy@smartrulercapture.com" class="text-sm text-primary hover:underline">privacy@smartrulercapture.com</a>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="border-t border-white/5 bg-black py-8 mt-auto">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-[10px] text-zinc-600">© 2025 Smart Ruler Capture.</p>
+            <div class="flex gap-6">
+                <a href="terms-of-use.html" class="text-[10px] text-zinc-500 hover:text-zinc-300">Terms of Use</a>
+                <a href="license.html" class="text-[10px] text-zinc-500 hover:text-zinc-300">License</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

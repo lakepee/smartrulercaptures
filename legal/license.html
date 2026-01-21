@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>License | Smart Ruler Capture</title>
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="assets/favicon_io/site.webmanifest">
+    <link rel="icon" href="assets/favicon_io/favicon.ico" type="image/x-icon">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind & Iconify -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        background: '#09090b',
+                        surface: '#18181b',
+                        surfaceHighlight: '#27272a',
+                        border: 'rgba(255,255,255,0.08)',
+                        primary: '#22d3ee',
+                        primaryDim: 'rgba(34, 211, 238, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #09090b; color: #e4e4e7; -webkit-font-smoothing: antialiased; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #09090b; }
+        ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+        .glass { background: rgba(24, 24, 27, 0.6); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            mask-image: radial-gradient(ellipse 80% 50% at 50% 0%, #000 70%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="relative min-h-screen">
+
+    <!-- Background -->
+    <div class="fixed inset-0 z-0 pointer-events-none">
+        <div class="bg-grid absolute inset-0"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+            <a href="../index.html" class="flex items-center gap-2 group">
+                <div class="relative w-8 h-8 flex items-center justify-center p-1">
+                    <img src="../assets/icons/logo.svg" alt="Smart Ruler Logo" class="w-full h-full object-contain">
+                </div>
+                <span class="text-sm font-semibold tracking-tight text-zinc-100">Smart Ruler</span>
+            </a>
+            <a href="../index.html" class="text-xs font-medium text-zinc-400 hover:text-white transition-colors flex items-center gap-2">
+                <span class="iconify" data-icon="lucide:arrow-left" data-width="14"></span> Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <main class="relative z-10 pt-32 pb-20 max-w-4xl mx-auto px-6">
+        
+        <div class="text-center mb-12">
+            <h1 class="text-3xl md:text-4xl font-semibold text-white mb-4">MIT License</h1>
+            <p class="text-zinc-400">Smart Ruler Capture is open source software.</p>
+        </div>
+
+        <!-- License Text Block -->
+        <div class="bg-black/40 border border-white/10 rounded-xl p-6 md:p-8 font-mono text-xs md:text-sm text-zinc-400 leading-relaxed overflow-x-auto shadow-2xl mb-12 relative group">
+            <div class="absolute top-4 right-4 text-zinc-600 group-hover:text-zinc-400 transition-colors">
+                <span class="iconify" data-icon="lucide:file-text" data-width="20"></span>
+            </div>
+            <p class="mb-4 text-zinc-500">Copyright (c) 2025 Smart Ruler Capture</p>
+            <p class="mb-4">Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+            <p class="mb-4">The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+            <p class="text-zinc-300 font-bold">THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</p>
+        </div>
+
+        <!-- Summary Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Permissions -->
+            <div class="p-6 rounded-xl bg-surface border border-green-500/20 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-12 bg-green-500/5 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2"></div>
+                <h3 class="flex items-center gap-2 text-white font-medium mb-4">
+                    <span class="iconify text-green-400" data-icon="lucide:check-circle-2"></span> You Can
+                </h3>
+                <ul class="space-y-3 text-sm text-zinc-400">
+                    <li class="flex gap-2"><span class="text-green-500/50">•</span> Commercial Use</li>
+                    <li class="flex gap-2"><span class="text-green-500/50">•</span> Modify Source Code</li>
+                    <li class="flex gap-2"><span class="text-green-500/50">•</span> Distribute Copies</li>
+                    <li class="flex gap-2"><span class="text-green-500/50">•</span> Private Use</li>
+                </ul>
+            </div>
+
+            <!-- Limitations -->
+            <div class="p-6 rounded-xl bg-surface border border-red-500/20 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-12 bg-red-500/5 rounded-full blur-2xl -translate-y-1/2 translate-x-1/2"></div>
+                <h3 class="flex items-center gap-2 text-white font-medium mb-4">
+                    <span class="iconify text-red-400" data-icon="lucide:alert-circle"></span> Limitations
+                </h3>
+                <ul class="space-y-3 text-sm text-zinc-400">
+                    <li class="flex gap-2"><span class="text-red-500/50">•</span> Liability (None)</li>
+                    <li class="flex gap-2"><span class="text-red-500/50">•</span> Warranty (None)</li>
+                </ul>
+                <div class="mt-4 pt-4 border-t border-white/5">
+                    <p class="text-xs text-zinc-500">You must include the original license and copyright notice with any copy.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-12 text-center">
+            <a href="https://github.com" target="_blank" class="inline-flex items-center gap-2 text-sm text-primary hover:text-primary/80 transition-colors">
+                <span class="iconify" data-icon="lucide:github"></span> View Source on GitHub
+            </a>
+        </div>
+
+    </main>
+</body>
+</html>
